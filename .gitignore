@@ -1,0 +1,28 @@
+# Environments
+.venv/
+rag_env/
+env/
+venv/
+ENV/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Storage
+data/
+*.faiss
+*.index
+
+# IDEs
+.vscode/
+.idea/
+.metals/
+.bsp/
+.scala-build/
+
+# OS files
+.DS_Store
+Thumbs.db

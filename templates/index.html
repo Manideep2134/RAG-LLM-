@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>AI Knowledge Core</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <h1 class="title">🤖 AI KNOWLEDGE CORE</h1>
+
+    <!-- Upload Section -->
+    <div class="upload-section">
+
+        <input type="file" id="pdfInput" hidden>
+        <button onclick="document.getElementById('pdfInput').click()">Select PDF</button>
+        <span id="fileName">No file selected</span>
+
+        <button onclick="uploadPDF()">UPLOAD PDF</button>
+
+        <input type="text" id="githubUrl" placeholder="GitHub Repository URL">
+        <button onclick="uploadGitHub()">ADD GITHUB</button>
+
+    </div>
+
+    <!-- Chat Box -->
+    <div id="chat-box" class="chat-box"></div>
+
+    <!-- Input Section -->
+    <div class="input-section">
+        <input type="text" id="question" placeholder="Enter command or query...">
+        <button onclick="askQuestion()">SEND ▶</button>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
